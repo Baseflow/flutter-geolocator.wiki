@@ -2,9 +2,7 @@ Version 7.0.0 of the geolocator contains four important (and breaking) changes. 
 
 ## Stable release for null safety.
 
-This should not effect users that haven't enabled their project or App to support null safety yet. To enable your project you must switch to the Flutter beta channel and update the SDK constraints in your pubspec.yaml to a version that supports null safety features (2.12.0-0 or higher). For more information check the official documentation here: https://dart.dev/null-safety#enable-null-safety.
-
-For users that did migrate there shouldn't be any big surprises. A few take aways:
+For users that migrated to null-safety and there shouldn't be any big surprises. A few take aways:
 
 1. The `getLastKnownPosition` returns a `Future<Position?>`. This is because if the last known position isn't available Android and iOS will both return a `null` value;
 2. The `timeLimit` parameter of the `getCurrentPosition` method accepts a `null` value, meaning the method will not timeout while waiting for a position to be resolved;
