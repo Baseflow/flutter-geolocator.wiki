@@ -83,7 +83,7 @@ Since version 6.1.0 the `int timeInterval` parameter of the `Geolocator.getPosit
 
 ## Removed deprecated global methods.
 
-With release 7.0.0 we will be removing the deprecated global methods (deprecated in [6.1.0](https://pub.dev/packages/geolocator/changelog#610)) from the code base. A complete overview of the method to be removed and its replacement method is listed below.
+With release 7.0.0 we removed the deprecated global methods (deprecated in [6.1.0](https://pub.dev/packages/geolocator/changelog#610)) from the code base. A complete overview of the method to be removed and its replacement method is listed below.
 
 | Removed method | Replacement method |
 | --- | --- |
