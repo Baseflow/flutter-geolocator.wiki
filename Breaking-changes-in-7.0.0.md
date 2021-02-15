@@ -38,10 +38,6 @@ After careful consideration we decided that the geolocator should not be storing
 When requesting permissions we can still detect if permissions have been simply denied or if they have been denied forever. This means that the `requestPermission` method will still report if permissions are denied forever. There fore we suggest users of the geolocator plugin to use the following flow:
 
 ```dart
-/// Determine the current position of the device.
-///
-/// When the location services are not enabled or permissions
-/// are denied the `Future` will return an error.
 bool serviceEnabled;
 LocationPermission permission;
 
